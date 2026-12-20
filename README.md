@@ -6,7 +6,7 @@
 
 
 
-I am a Cybersecurity graduate from the State University of New York at Buffalo with a profound interest in Digital Forensics and Cloud Security. Professionally, I work as an Infrastructure & Cybersecurity Analyst at Fizen Technology, who consistently strives to make the Internet a safer place.
+I am a Cybersecurity graduate from the State University of New York at Buffalo with a profound interest in Digital Forensics and Cloud Security. Professionally, I work as an Infrastructure & Cybersecurity Analyst at Fizen Technology, who consistently strives to make the Internet safer.
 
 
 ## Objective
