@@ -1,8 +1,16 @@
 
 # Hello, I'm Rohan Dalvi
-<a href="https://www.linkedin.com/in/rohan-dalvi/" target="_blank"><img src="https://img.shields.io/badge/LinkedIn-0077B5?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn Badge" /></a>
-<a href="https://rohan-dalvi-cybersecurit-rzqy3ib.gamma.site/"><img src="https://img.shields.io/badge/-Portfolio-8A2BE2?style=for-the-badge&logo=google-chrome&logoColor=white" /></a>
-<a href="https://www.medium.com/@rohanjdalvi1402"><img src="https://img.shields.io/badge/-Medium-000000?style=for-the-badge&logo=medium&logoColor=white" /></a>
+<p align="left">
+  <a href="https://www.linkedin.com/in/YOUR-LINKEDIN/" target="_blank">
+    <img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=flat&logo=linkedin&logoColor=white" />
+  </a>
+  <a href="https://medium.com/@YOUR-USERNAME" target="_blank">
+    <img src="https://img.shields.io/badge/Medium-000000?style=flat&logo=medium&logoColor=white" />
+  </a>
+  <a href="https://YOUR-PORTFOLIO-URL.com" target="_blank">
+    <img src="https://img.shields.io/badge/Portfolio-CC5533?style=flat&logo=googlechrome&logoColor=white" />
+  </a>
+</p>
 
 
 
